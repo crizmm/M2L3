@@ -1,0 +1,26 @@
+body {
+    font-family: sans-serif; /* Familia de fuentes */
+    font-size: 15px; /* El tamaño de la fuente principal en el tag <p></p> */
+    background-color: #ffffffa4; /* El color del fondo de la página web */
+    color: #000000; /* El color del texto*/ 
+}
+h1 {
+    color: #091474; /* El color de la cabecera */
+    font-size: 24px; /* El tamaño de la fuente de la cabecera */
+    font-family: 'Times New Roman', Times, serif, serif; /* La familia tipográfica utilizada en la cabecera */
+}
+h2 {
+    color:#091474;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif, serif;
+}
+
+ul{
+    background-color: #ffffff;
+    border:#000000 
+}
+img{
+    display: block;   
+    margin: 0 auto; 
+    width: 500px 
+}
